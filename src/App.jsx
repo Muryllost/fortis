@@ -7,7 +7,7 @@ import {
   BriefcaseBusiness, Mail, MapPin, Phone, BadgeCheck, Flame, HeartPulse
 } from 'lucide-react'
 
-const WHATSAPP_NUMBER = '5517991231211'
+const WHATSAPP_NUMBER = '5517991014969'
 const EMAIL = 'contato@fortissma.com'
 const INSTAGRAM = 'https://www.instagram.com/fortis.ssma/'
 
